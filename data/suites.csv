@@ -1,0 +1,6 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Sat Dec 26 20:16:56 UTC 2026","Sat Dec 26 20:16:57 UTC 2026","489","chromium","users/getUser.spec.ts","GET Users API","","","GET /users - success",""
+"passed","Sat Dec 26 20:16:56 UTC 2026","Sat Dec 26 20:16:56 UTC 2026","80","chromium","auth/login.spec.ts","Auth API - Login","","","POST /login - invalid credentials",""
+"passed","Sat Dec 26 20:16:56 UTC 2026","Sat Dec 26 20:16:56 UTC 2026","126","chromium","auth/login.spec.ts","Auth API - Login","","","POST /login - valid credentials",""
+"passed","Sat Dec 26 20:16:57 UTC 2026","Sat Dec 26 20:16:57 UTC 2026","191","chromium","users/getUser.spec.ts","GET Users API","","","GET /users - unauthorized",""
+"passed","Sat Dec 26 20:16:57 UTC 2026","Sat Dec 26 20:16:57 UTC 2026","288","chromium","users/getUser.spec.ts","GET Users API","","","GET /users - without token",""
